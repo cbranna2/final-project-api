@@ -12,7 +12,9 @@
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:seed": "prisma db seed",
-    "prisma:reset": "prisma migrate reset"
+    "prisma:reset": "prisma migrate reset",
+    "migrate:deploy": "prisma migrate deploy",
+    "seed:prod": "prisma db seed"
   },
   "prisma": {
     "seed": "node prisma/seed.js"
