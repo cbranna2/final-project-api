@@ -11,7 +11,12 @@ const options = {
     },
     servers: [
       {
+        url: "https://final-project-api-37rd.onrender.com/",
+        description: "Production server",
+      },
+      {
         url: "http://localhost:8080",
+        description: "Local server",
       },
     ],
     components: {
@@ -25,7 +30,7 @@ const options = {
     },
     security: [],
   },
-  apis: ["./src/routes/*.js"], // we will document routes here
+  apis: ["./routes/*.js"], // FIXED path
 };
 
 const specs = swaggerJSDoc(options);
