@@ -30,7 +30,7 @@ const options = {
     },
     security: [],
   },
-  apis: ["./routes/*.js"], // FIXED path
+  apis: ["./src/routes/*.js"], // FIXED path
 };
 
 const specs = swaggerJSDoc(options);

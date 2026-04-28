@@ -5,6 +5,21 @@ import { authenticate } from "../middleware/auth.middleware.js";
 const router = express.Router();
 
 /**
+ * @swagger
+ * /api/tasks:
+ *   get:
+ *     summary: Get all tasks
+ *     tags: [Tasks]
+ *     security:
+ *       - bearerAuth: []
+ *     responses:
+ *       200:
+ *         description: List of tasks
+ *       401:
+ *         description: Unauthorized
+ */
+
+/**
  * @openapi
  * /api/tasks:
  *   post:
